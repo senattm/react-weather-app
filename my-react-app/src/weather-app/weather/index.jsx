@@ -21,7 +21,7 @@ export default function Weather() {
       const forecastData = await forecastRes.json();
 
       setWeatherData(weather);
-      setForecast(forecastData.list.slice(0, 8)); // 8 saatlik
+      setForecast(forecastData.list.slice(0, 8));
     } catch (e) {
       console.log(e);
     } finally {
