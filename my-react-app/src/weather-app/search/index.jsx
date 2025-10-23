@@ -1,8 +1,7 @@
 import "../styles.css";
 export default function Search({ search, setSearch, handleSearch }) {
   return (
-    <div className="weather-container">
-    <div className="search-engine">
+    <div>
       <input
         type="text"
         placeholder="Enter City Name"
@@ -10,10 +9,7 @@ export default function Search({ search, setSearch, handleSearch }) {
         value={search}
         onChange={(event) => setSearch(event.target.value)}
       />
-      <button onClick={handleSearch}>
-        Search
-      </button>
-    </div>
+      <button onClick={handleSearch}>Search</button>
     </div>
   );
 }
