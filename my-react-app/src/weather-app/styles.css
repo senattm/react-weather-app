@@ -1,0 +1,118 @@
+body {
+  font-family: "SF Pro Display", "Poppins", sans-serif;
+  background: linear-gradient(180deg, #6fd6ff 0%, #c7b8ff 100%);
+}
+
+.weather-container {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.25));
+  border-radius: 26px;
+  box-shadow: 0 10px 25px rgba(145, 122, 255, 0.25);
+  padding: 18px;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 14px;
+}
+
+.search-box input {
+  width: 50%;
+  padding: 12px 15px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  outline: none;
+  font-size: 18px;
+  color: #1e3a8a;
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.search-box input:focus {
+  box-shadow: 0 0 6px rgba(150, 130, 255, 0.5);
+}
+
+.search-box button {
+  background: #7ea6f4;
+  border: none;
+  border-radius: 14px;
+  color: #ffffff;
+  padding: 12px 15px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.city-name {
+  font-size: 35px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #12284a;
+}
+
+.date {
+  font-size: 15px;
+  opacity: 0.8;
+  margin-bottom: 12px;
+  color: #314d85;
+}
+
+.weather-icon {
+  width: 90px;
+  margin-bottom: -15px;
+}
+
+.temp {
+  font-size: 80px;
+  font-weight: 700;
+  margin: 10px;
+  color: #12284a;
+}
+
+.description {
+  font-size: 18px;
+  text-transform: capitalize;
+  opacity: 0.9;
+  color: #6a5acd;
+}
+
+.weather-info {
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid rgba(10, 37, 64, 0.2);
+  padding-top: 12px;
+}
+
+.column p {
+  margin: 3px 0;
+  font-size: 13px;
+  color: #1e3a8a;
+}
+
+.hourly {
+  display: flex;
+  gap: 8px;
+}
+
+.hourly::-webkit-scrollbar-thumb {
+  background: rgba(122, 164, 255, 0.5);
+  border-radius: 10px;
+}
+
+.hour-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 80px;
+  background: #d9dcff;
+  border-radius: 12px;
+  color: #1e3a8a;
+  border: 1px solid rgba(120, 130, 255, 0.35);
+  box-shadow: 0 4px 12px rgba(120, 100, 255, 0.25);
+}
+
+
+.hour-card img {
+  width: 55px;
+  margin: 3px 0;
+}
